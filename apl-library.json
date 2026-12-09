@@ -1,20 +1,20 @@
 {
-  "name": "large_image_source_openslide",
-  "package": "large-image-source-openslide",
-  "version": "1.0.0",
-  "title": "مكتبة large_image_source_openslide — مكتبة large_image_source_openslide للغة APL للغة APL",
-  "description": "مكتبة large_image_source_openslide للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_openslide.",
-  "entry": "large_image_source_openslide_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "large-image-source-openslide"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "large_image_source_openslide"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-large_image_source_openslide"
+ "name": "large_image_source_openslide",
+ "package": "large-image-source-openslide",
+ "version": "1.0.0",
+ "title": "مكتبة large_image_source_openslide للغة APL",
+ "description": "مكتبة large_image_source_openslide للغة APL. كلمات عربية للغة APL تلف حزمة large_image_source_openslide.",
+ "entry": "large_image_source_openslide_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "large-image-source-openslide"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "large_image_source_openslide"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-large_image_source_openslide"
 }
